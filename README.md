@@ -62,9 +62,7 @@ A FinTech platform showcasing digital financial solutions and self-finance servi
 **Tech Stack:** Next.js, Tailwind CSS, REST APIs
 
 <p>
-  <a href="https://selffinportal.com/">
-    <img src="https://img.shields.io/badge/Live_Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
+   <img src="https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge" />
 </p>
 
 ### 2. Newish Technology – Corporate Website & Admin Panel
