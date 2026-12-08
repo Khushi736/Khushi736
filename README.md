@@ -77,7 +77,9 @@ A full-stack corporate website and centralized admin management platform.
 **Tech Stack:** Next.js, Node.js, Express.js, MySQL
 
 <p>
-  <img src="https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge" />
+  <a href="https://www.newishtechnology.com/">
+    <img src="https://img.shields.io/badge/Live_Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 ### 3. Skill Art – NGO & Volunteer Learning Platform
